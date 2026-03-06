@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="shell.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:shell"
+    Title="shell"
+    Background="Coral"
+    Shell.TitleColor="Azure"
+    Shell.BackgroundColor="Gray"
+    >
+    <TabBar Shell.TabBarBackgroundColor="Black" Shell.TabBarForegroundColor="DeepSkyBlue" Shell.TabBarTitleColor="Cyan">
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+        </Tab>
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+         </Tab>
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+        </Tab>
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+        </Tab>
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+        </Tab>
+        <Tab Title="Home" Icon="sec.png">
+            <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+        </Tab>
+    </TabBar>
+
+    <!-- бургер меню + вложение вкладки в всплывающем списике (верхнеее меню навигации на телефоне
+    
+    <Shell.FlyoutHeader>
+        <Label Text="menu" Margin="10" HorizontalTextAlignment="Center" TextColor="BlanchedAlmond"/>
+    </Shell.FlyoutHeader>
+    <Shell.FlyoutFooter>
+        <Button Text="button"/>
+    </Shell.FlyoutFooter>
+    <FlyoutItem FlyoutDisplayOptions="AsMultipleItems">
+        <Tab Title="group of element" 
+             FlyoutDisplayOptions="AsMultipleItems">
+            <ShellContent Title="home" FlyoutIcon="pageicon.png"  ContentTemplate="{DataTemplate local:MainPage}" />
+            <ShellContent Title="shell" FlyoutIcon="pageicon.png"  ContentTemplate="{DataTemplate local:ShellPage}" />
+        </Tab>
+    </FlyoutItem>
+    <FlyoutItem Title="Shell" FlyoutIcon="sec.png" Route="ShellPage">
+        <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+    </FlyoutItem>
+    <MenuItem Text="going to site" Clicked="MenuItem_Clicked"/>
+    -->
+    <!-- burger menu, flyout item
+    
+    <FlyoutItem Title="homew" FlyoutIcon="sec.png" Route="MainPage">
+        <ShellContent ContentTemplate="{DataTemplate local:MainPage}"/>
+    </FlyoutItem>
+
+    <FlyoutItem Title="shell" FlyoutIcon="pageicon.png" Route="ShellPage">
+        <ShellContent ContentTemplate="{DataTemplate local:ShellPage}"/>
+    </FlyoutItem>
+    -->
+    <!-- burger menu, shell content
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+   
+    <ShellContent
+        Title="Shell"
+        Icon="pageicon.png"
+        ContentTemplate="{DataTemplate local:ShellPage}"
+        Route="ShellPage"
+        />
+    -->
+</Shell>
